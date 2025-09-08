@@ -1,0 +1,15 @@
+.footer {
+  &Wrapper {
+    display: flex;
+    width: 98%;
+    margin: auto;
+    gap: 10px;
+  }
+  &Icon {
+    position: relative !important;
+    &Wrapper {
+      width: 40px !important;
+      height: 40px !important;
+    }
+  }
+}

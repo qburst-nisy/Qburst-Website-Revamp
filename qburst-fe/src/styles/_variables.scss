@@ -1,0 +1,43 @@
+$font-sizes: (
+  "heading1": 32px,
+  "sectionText1": 16px,
+  "bodyText1": 12px
+);
+
+$font-weights: (
+  "extraBold": 800,
+  "semiBold": 600,
+  "bold": 700,
+  "sectionHeadingsLink": 500,
+  "bodyText1": 400,
+  "bodyText2": 300
+);
+
+$alignments: (
+  "left": left,
+  "right": right,
+  "center": center
+);
+
+$line-height: (
+  "heading1": 30px,
+  "heading2": 24px,
+  "heading3": 22px,
+  "heading4": 40px,
+  "heading5": 35px,
+  "heading6": 32px
+);
+$letter-spacing: (
+  "textLarge": 0.48px,
+  "textSmall": 0.44px,
+  "textMedium": 0.32px
+);
+
+$breakpointSmall: 480px;
+$breakpointMedium: 768px;
+$breakpointLarge: 1024px;
+$breakpointSmallScreenMaxWidthLimit: 479px;
+$breakpointMediumScreenMinWidthLimit: 767px;
+$breakpointMediumScreenMaxWidthLimit: 1023px;
+$breakpointLargeScreenMinWidthLimit: 1366px;
+$breakpointLargeScreenMaxWidthLimit: 1400px;

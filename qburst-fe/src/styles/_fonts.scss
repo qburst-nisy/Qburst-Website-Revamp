@@ -1,0 +1,21 @@
+@use "./mixins/font-face" as *;
+
+// To-Do: Need to update the font after figma is available
+@include font-face(
+  "Montserrat Regular",
+  "/fonts/Montserrat-Regular",
+  400,
+  normal
+);
+
+@include font-face(
+  "Montserrat Medium",
+  "/fonts/Montserrat-Medium",
+  500,
+  normal
+);
+
+// Font
+$fontFamilyBody: "Montserrat Regular", sans-serif;
+$fontFamilyRegular: "Montserrat Regular";
+$fontFamilyMedium: "Montserrat Medium";

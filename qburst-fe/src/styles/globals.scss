@@ -1,0 +1,35 @@
+@use "fonts.scss" as *;
+@use "color.scss" as *;
+
+body {
+  margin: 0;
+  font-family: $fontFamilyRegular, "Open Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: $white;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+$theme-colors: (
+  // colors added must be added inside colorConfig.ts
+  "black": #000000,
+  "white": #ffffff,
+  "red": #e62552,
+  "peach-puff": #ffdab9
+);
+
+@mixin defineColor($name, $color) {
+  --#{$name}: #{$color};
+}
+
+:root {
+  --header-height: 0px;
+  --footer-height: 40px;
+  @each $variable, $color in $theme-colors {
+    @include defineColor(#{$variable}, $color);
+  }
+}

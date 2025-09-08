@@ -1,0 +1,33 @@
+// Import colors and themes
+@use "../../styles/color" as *;
+@use "../../styles/variables" as *;
+
+.text {
+  // Alignment classes
+  @each $key, $alignment in $alignments {
+    &__align-#{$key} {
+      text-align: $alignment;
+    }
+  }
+
+  // Font size classes
+  @each $key, $font-size in $font-sizes {
+    &__size-#{$key} {
+      font-size: $font-size;
+    }
+  }
+
+  // Font weight classes
+  @each $key, $font-weight in $font-weights {
+    &__weight-#{$key} {
+      font-weight: $font-weight;
+    }
+  }
+
+  // Text color classes using color-map
+  @each $color-name, $color-value in $color-map {
+    &__color-#{$color-name} {
+      color: $color-value;
+    }
+  }
+}
