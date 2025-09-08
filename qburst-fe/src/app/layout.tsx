@@ -4,7 +4,6 @@ import "../styles/globals.scss";
 import styles from "./styles.module.scss";
 
 import { getLayoutData } from "@/apiServices";
-import Footer from "@/components/Footer";
 
 // To-Do: Need to take this from translations
 export const metadata: Metadata = {
@@ -20,12 +19,11 @@ export default async function RootLayout({
 }>) {
   const layoutData = await getLayoutData();
   console.log("layoutData", layoutData);
-  const footerData = layoutData?.data?.footer;
   return (
     <html lang="en">
       <body>
         <div className={styles.wrapper}>{children}</div>
-        <Footer id={footerData.id} social_links={footerData.social_links} />
+        {/* <Footer id={footerData.id} social_links={footerData.social_links} /> */}
       </body>
     </html>
   );
